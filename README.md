@@ -1,50 +1,99 @@
-Dolores_ar
+# Dolores AR
 
-![Captura 1](img/cap1.png)
-![Captura 2](img/cap2.png)
-![Captura 3](img/cap3.png)
-![Captura 4](img/cap4.png)
-![Captura 5](img/cap5.png)
-![Captura 6](img/cap6.png)
-![Captura 7](img/cap7.png)
-![Captura 8](img/cap8.png)
-![Captura 9](img/cap9.png)
-![Captura 10](img/cap10.png)
-![Captura 11](img/cap11.png)
-![Captura 12](img/cap12.png)
-![Captura 13](img/cap13.png)
-![Captura 14](img/cap14.png)
-![Captura 15](img/cap15.png)
-![Captura 16](img/cap16.png)
-![Captura 17](img/cap17.png)
-![Captura 18](img/cap18.png)
-![Captura 19](img/cap19.png)
-![Captura 20](img/cap20.png)
-![Captura 21](img/cap21.png)
-![Captura 22](img/cap22.png)
-![Captura 23](img/cap23.png)
-![Captura 24](img/cap24.png)
-![Captura 25](img/cap25.png)
-![Captura 26](img/cap26.png)
-![Captura 27](img/cap27.png)
-![Captura 28](img/cap28.png)
-![Captura 29](img/cap29.png)
-![Captura 30](img/cap30.png)
-![Captura 31](img/cap31.png)
-![Captura 32](img/cap32.png)
-![Captura 33](img/cap33.png)
-![Captura 34](img/cap34.png)
-![Captura 35](img/cap35.png)
-![Captura 36](img/cap36.png)
-![Captura 37](img/cap37.png)
-![Captura 38](img/cap38.png)
-![Captura 39](img/cap39.png)
-![Captura 40](img/cap40.png)
-![Captura 41](img/cap41.png)
-![Captura 42](img/cap42.png)
-![Captura 43](img/cap43.png)
-![Captura 44](img/cap44.png)
-![Captura 45](img/cap45.png)
-![Captura 46](img/cap46.png)
-![Captura 47](img/cap47.png)
-![Captura 48](img/cap48.png)
+## 📸 Capturas de las pruebas (ciclo rojo → verde)
+
+🔴 **Rojo**: se escribe la prueba y falla. 🟢 **Verde**: se escribe el mínimo código y pasa.
+
+### Inicio
+
+**🔴 Rojo** — `test/geo_test.dart`
+
+![🔴 Rojo test/geo_test.dart](./img/01_rojo_geo_test.png)
+
+**🟢 Verde** — `lib/dominio/geo.dart`
+
+![🟢 Verde lib/dominio/geo.dart](./img/02_verde_geo.png)
+
+**🔴 Rojo** — `test/geo_test.dart`
+
+![🔴 Rojo test/geo_test.dart](./img/03_rojo_geo_test.png)
+
+**🟢 Verde** — `lib/dominio/geo.dart`
+
+![🟢 Verde lib/dominio/geo.dart](./img/04_verde_geo.png)
+
+**🔴 Rojo** — `test/geo_test.dart`
+
+![🔴 Rojo test/geo_test.dart](./img/05_rojo_geo_test.png)
+
+**🟢 Verde** — `lib/dominio/geo.dart`
+
+![🟢 Verde lib/dominio/geo.dart](./img/06_verde_geo.png)
+
+**🟢 Verde** — `lib/dominio/lugar.dart`
+
+![🟢 Verde lib/dominio/lugar.dart](./img/07_verde_lugar.png)
+
+**🟢 Verde** — `lib/dominio/catalogo.dart`
+
+![🟢 Verde lib/dominio/catalogo.dart](./img/08_verde_catalogo.png)
+
+**🔴 Rojo** — `test/motor_ar_test.dart`
+
+![🔴 Rojo test/motor_ar_test.dart](./img/09_rojo_motor_ar_test.png)
+
+**🟢 Verde** — `lib/dominio/motor_ar.dart`
+
+![🟢 Verde lib/dominio/motor_ar.dart](./img/10_verde_motor_ar.png)
+
+**🔴 Rojo** — `test/pasaporte_test.dart`
+
+![🔴 Rojo test/pasaporte_test.dart](./img/11_rojo_pasaporte_test.png)
+
+**🟢 Verde** — `lib/dominio/pasaporte.dart`
+
+![🟢 Verde lib/dominio/pasaporte.dart](./img/12_verde_pasaporte.png)
+
+**🔴 Rojo** — `test/ar_viewmodel_test.dart`
+
+![🔴 Rojo test/ar_viewmodel_test.dart](./img/13_rojo_ar_viewmodel_test.png)
+
+**🟢 Verde** — `lib/presentacion/ar_viewmodel.dart`
+
+![🟢 Verde lib/presentacion/ar_viewmodel.dart](./img/14_verde_ar_viewmodel.png)
+
+**📷** — `lib/datos/fuentes_simuladas.dart`
+
+![📷 lib/datos/fuentes_simuladas.dart](./img/15_captura_fuentes_simuladas.png)
+
+### 18. Controles de demo: el deslizador (solo en modo demo).
+
+**📷** — `lib/presentacion/fondo_camara.dart`
+
+![📷 lib/presentacion/fondo_camara.dart](./img/16_captura_fondo_camara.png)
+
+**📷** — `lib/presentacion/pantalla_ar.dart`
+
+![📷 lib/presentacion/pantalla_ar.dart](./img/17_captura_pantalla_ar.png)
+
+**📷** — `lib/presentacion/pantalla_inicio.dart`
+
+![📷 lib/presentacion/pantalla_inicio.dart](./img/18_captura_pantalla_inicio.png)
+
+**📷** — `lib/main.dart`
+
+![📷 lib/main.dart](./img/19_captura_main.png)
+
+### 22. Toca una etiqueta: se abre el detalle.
+
+**📷** — `lib/main.dart`
+
+![📷 lib/main.dart](./img/20_captura_main.png)
+
+**📷** — `lib/main.dart`
+
+![📷 lib/main.dart](./img/21_captura_main.png)
+
+**📷** — `lib/presentacion/pantalla_modelo3d.dart`
+
+![📷 lib/presentacion/pantalla_modelo3d.dart](./img/22_captura_pantalla_modelo3d.png)
